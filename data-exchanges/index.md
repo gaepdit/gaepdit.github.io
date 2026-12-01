@@ -9,9 +9,9 @@ See also:
 * [Diagram of all data exchanges](data-exchange-diagram.pdf) (original at `\\dnr-n3400-05a\dnr-tt-dat\SHARED\DO\EPD DOIT\Data Exchanges\Diagrams\`)
 * [Description of web services](web-services.html)
 
-## FIS (Facility Identification System)
+## FIS (Facility Identification System) (Enfotech)
 
-👉 EPD facility info sent to Enfotech
+👉 EPD facility info sent to FIS
 
 ### GAPDES (Georgia Pollution Discharge Elimination System)
 
@@ -24,7 +24,7 @@ flowchart TD;
     B -- NODE_FLOW_FACID.dbo.sp_Load_FIS --> C
     C[(MFL_GA_STG)]
     C -- web service --> D
-    D(EnfoTech FIS application)
+    D(FIS application)
 ```
 
 ### Air Branch
@@ -38,19 +38,19 @@ flowchart TD;
     B -- AIRBRANCH.etl.USP_IAIP_TO_STG --> C
     C[(MFL_GA_STG)]
     C -- web service --> D
-    D(EnfoTech FIS application)
+    D(FIS application)
 ```
 
-## GEOS (Georgia EPD Online System)
+## GEOS (Georgia EPD Online System) (Enfotech)
 
-👉 Permit application info received from Enfotech
+👉 Permit application info received from GEOS
 
 ### Air Branch
 
 ```mermaid
 flowchart TD;
 
-    A(EnfoTech GEOS application)
+    A(GEOS application)
     A -- web service --> B
     B[(MFL_GA_STG)]
     B -- MFL_GA_STG.dbo.USP_STG_TO_IAIP --> C
@@ -71,16 +71,16 @@ flowchart TD;
 ```mermaid
 flowchart TD;
 
-    A(EnfoTech GEOS application)
+    A(GEOS application)
     A -- web service --> B
     B[(MFL_GA_STG)]
     B -- web service? --> C
     C(Windsor GAPDES application)
 ```
 
-## FIMS (Financial Information Management System)
+## FIMS (Financial Information Management System) (Enfotech)
 
-👉 Fee info sent to Enfotech
+👉 Fee info sent to FIMS
 
 ### SDWIS (Safe Drinking Water Information System)
 
@@ -93,7 +93,7 @@ flowchart TD;
     B -- MFL_GA_STG.dbo.USP_TRANSFER_SDWIS_DATA --> C
     C[(MFL_GA_STG.FIMS.*)]
     C -- web service --> D
-    D(EnfoTech FIMS application)
+    D(FIMS application)
 ```
 
 ### GAPDES
@@ -101,7 +101,7 @@ flowchart TD;
 ```mermaid
 flowchart LR;
 
-    A(EnfoTech GEOS application) --> B(EnfoTech FIMS application)
+    A(GEOS application) --> B(FIMS application)
 ```
 
 ## EIS (Emissions Inventory System)
