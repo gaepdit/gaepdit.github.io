@@ -15,7 +15,6 @@
 | [GOMAS Public](https://github.com/gaepdit/GOMAS_Public)                                            | .NET Framework MVC       |
 | [MORS](https://github.com/gaepdit/MORS)                                                            | JSP                      |
 | [Outreach iFrames](https://github.com/gaepdit/Outreach-iFrames)                                    | .NET Framework Web Forms |
-| [Permit Search](https://github.com/gaepdit/permit-search)                                          | .NET Framework Web Forms |
 | [PSD Modeling Inventory](https://github.com/gaepdit/psd-modeling-inventory)                        | .NET Framework MVC       |
 | [RA - Rivers Alive](https://github.com/gaepdit/RiversAlive)                                        | .NET Framework Web Forms |
 | [RAD - Radioactive Database](https://github.com/gaepdit/RAD_Online)                                | .NET Framework Web Forms |
